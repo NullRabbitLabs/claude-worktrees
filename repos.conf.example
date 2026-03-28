@@ -1,0 +1,9 @@
+# repos.conf — list your git repo directories, one per line.
+# These are directory names relative to this project root.
+# Lines starting with # are comments.
+
+# Example for a typical monorepo:
+# backend
+# frontend
+# infra
+# shared-lib
